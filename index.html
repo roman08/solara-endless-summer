@@ -1,0 +1,605 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+  <title>SOLARA — ENDLESS SUMMER 2026 | Resort Wear Collection</title>
+  <meta name="description" content="SOLARA Endless Summer 2026. Una colección diseñada para quienes convierten cada destino en una experiencia inolvidable. Lino premium, vestidos de playa y sets resort de lujo."/>
+  <meta name="keywords" content="resort wear, luxury summer fashion, beachwear collection, summer outfits, luxury resort clothing, tropical fashion, premium summer collection, linen resort wear"/>
+  <meta name="robots" content="index, follow"/>
+  <meta property="og:type" content="website"/>
+  <meta property="og:title" content="SOLARA — ENDLESS SUMMER 2026"/>
+  <meta property="og:description" content="Una colección diseñada para quienes convierten cada destino en una experiencia inolvidable."/>
+  <meta property="og:url" content="https://solara-resort.demo"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Collection","name":"SOLARA Endless Summer 2026","description":"Colección resort wear de lujo inspirada en destinos exclusivos y playas paradisíacas.","brand":{"@type":"Brand","name":"SOLARA"},"offers":{"@type":"AggregateOffer","priceCurrency":"MXN","availability":"https://schema.org/InStock"}}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,300;0,6..96,400;0,6..96,500;1,6..96,300;1,6..96,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="solara.css"/>
+</head>
+<body>
+
+<!-- POPUP -->
+<div class="popup-veil" id="popup">
+  <div class="popup-panel">
+    <button class="popup-x" id="popup-x">✕</button>
+    <div class="popup-img-col">
+      <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=500&h=700&fit=crop" alt="SOLARA Collection" loading="lazy"/>
+    </div>
+    <div class="popup-text-col">
+      <span class="popup-eyebrow">ACCESO ANTICIPADO</span>
+      <h2 class="popup-h">Sé la primera<br/><em>en descubrirla</em></h2>
+      <p>Obtén acceso anticipado a la colección Endless Summer 2026 y descuentos exclusivos para suscriptoras.</p>
+      <form class="popup-form" id="popup-form">
+        <input type="text" placeholder="Tu nombre" id="pp-name" required/>
+        <input type="email" placeholder="Correo electrónico" id="pp-email" required/>
+        <input type="tel" placeholder="WhatsApp" id="pp-phone"/>
+        <button type="submit" class="btn-sand w-full">OBTENER ACCESO ANTICIPADO</button>
+      </form>
+      <span class="popup-fine">Acceso exclusivo · Sin spam · Cancela cuando quieras</span>
+    </div>
+  </div>
+</div>
+
+<!-- NAV -->
+<nav class="nav" id="nav">
+  <a href="#inicio" class="nav-logo">SOLARA</a>
+  <div class="nav-links">
+    <a href="#capitulo-1" class="nav-link">The Arrival</a>
+    <a href="#capitulo-2" class="nav-link">The Escape</a>
+    <a href="#lookbook" class="nav-link">Lookbook</a>
+    <a href="#coleccion" class="nav-link">Colección</a>
+    <a href="#capitulo-3" class="nav-link">The Sunset</a>
+  </div>
+  <div class="nav-end">
+    <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20colecci%C3%B3n%20Endless%20Summer%202026." target="_blank" rel="noopener" class="nav-wa" aria-label="WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+    </a>
+    <button class="nav-menu-btn" id="nav-menu-btn" aria-label="Menú">
+      <span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#capitulo-1">The Arrival</a>
+  <a href="#capitulo-2">The Escape</a>
+  <a href="#lookbook">Lookbook</a>
+  <a href="#coleccion">Colección</a>
+  <a href="#capitulo-3">The Sunset</a>
+  <a href="#capitulo-4">Endless Summer</a>
+  <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="mm-wa">Comprar por WhatsApp</a>
+</div>
+
+<!-- ========== HERO ========== -->
+<section class="hero" id="inicio">
+  <div class="hero-media">
+    <video
+      class="hero-bg-video"
+      autoplay
+      muted
+      loop
+      playsinline
+      preload="metadata"
+      poster="https://images.pexels.com/photos/1457983/pexels-photo-1457983.jpeg?auto=compress&cs=tinysrgb&w=1800&h=900&fit=crop"
+      aria-hidden="true"
+    >
+      <!-- Video 1: Beach resort aerial — Tom Fisk / Pexels -->
+      <source src="https://videos.pexels.com/video-files/2121713/2121713-hd_1920_1080_25fps.mp4" type="video/mp4"/>
+      <!-- Video 2: Tropical beach front — Peggy Anke / Pexels -->
+      <source src="https://videos.pexels.com/video-files/14695700/14695700-hd_1920_1080_24fps.mp4" type="video/mp4"/>
+      <!-- Video 3: Aerial resort — Tom Fisk / Pexels -->
+      <source src="https://videos.pexels.com/video-files/2169880/2169880-hd_1920_1080_24fps.mp4" type="video/mp4"/>
+      <!-- Fallback image si el navegador no soporta video -->
+      <img src="https://images.pexels.com/photos/1457983/pexels-photo-1457983.jpeg?auto=compress&cs=tinysrgb&w=1800&h=900&fit=crop" alt="SOLARA Endless Summer" class="hero-bg-img" fetchpriority="high"/>
+    </video>
+    <div class="hero-overlay-grad"></div>
+  </div>
+  <!-- Cinematic grain -->
+  <div class="hero-grain" aria-hidden="true"></div>
+  <div class="hero-inner">
+    <div class="hero-text-block" id="hero-text">
+      <span class="hero-eyebrow" data-reveal>SOLARA · COLLECTION 2026</span>
+      <h1 class="hero-title" data-reveal data-delay="200">
+        ENDLESS<br/>
+        <em>SUMMER</em>
+      </h1>
+      <p class="hero-sub" data-reveal data-delay="400">"Una colección diseñada para quienes convierten<br/>cada destino en una experiencia inolvidable."</p>
+      <div class="hero-ctas" data-reveal data-delay="600">
+        <a href="#capitulo-1" class="btn-pearl">Explorar Colección</a>
+        <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20colecci%C3%B3n%20Endless%20Summer%202026." target="_blank" rel="noopener" class="btn-ghost-hero">Comprar por WhatsApp</a>
+      </div>
+    </div>
+    <div class="hero-scroll-label" aria-hidden="true">
+      <span>SCROLL</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </div>
+  <!-- Floating season label -->
+  <div class="hero-season" aria-hidden="true">RESORT 2026</div>
+</section>
+
+<!-- ========== CAPÍTULO I: THE ARRIVAL ========== -->
+<section class="chapter chapter-arrival" id="capitulo-1">
+  <div class="chapter-marker" aria-hidden="true">
+    <span class="cm-num">I</span>
+    <span class="cm-rule"></span>
+    <span class="cm-label">THE ARRIVAL</span>
+  </div>
+  <div class="arrival-layout">
+    <div class="arrival-visual" data-parallax="0.3">
+      <img src="https://images.pexels.com/photos/3889843/pexels-photo-3889843.jpeg?auto=compress&cs=tinysrgb&w=800&h=1000&fit=crop" alt="The Arrival — SOLARA" loading="lazy" data-reveal/>
+      <div class="arrival-caption" data-reveal data-delay="200">Lanzamiento · Mayo 2026</div>
+    </div>
+    <div class="arrival-text">
+      <h2 class="chapter-title" data-reveal>El Comienzo<br/><em>De Algo Eterno</em></h2>
+      <p class="chapter-body" data-reveal data-delay="100">La colección Endless Summer nació de un sueño: los atardeceres de Positano, las aguas de Tulum, el silencio de Mykonos al mediodía. Cada prenda lleva consigo la memoria de un lugar que solo existe cuando se vive plenamente.</p>
+      <p class="chapter-body" data-reveal data-delay="200">Lino premium cultivado en el Mediterráneo. Algodón ligero de comercio justo. Telas que respiran con el viento y que mejoran con cada lavado.</p>
+      <div class="arrival-tags" data-reveal data-delay="300">
+        <span>Lino Premium</span>
+        <span>Algodón Ligero</span>
+        <span>Acabados de Lujo</span>
+        <span>Colores Naturales</span>
+      </div>
+      <a href="#coleccion" class="btn-ocean" data-reveal data-delay="400">Descubrir La Colección</a>
+    </div>
+  </div>
+  <!-- Second image full bleed -->
+  <div class="arrival-fullbleed" data-reveal>
+    <img src="https://images.pexels.com/photos/1562983/pexels-photo-1562983.jpeg?auto=compress&cs=tinysrgb&w=1600&h=700&fit=crop" alt="SOLARA Resort landscape" loading="lazy"/>
+    <div class="fullbleed-overlay">
+      <blockquote class="fullbleed-quote">"No es solo ropa.<br/>Es una forma de vivir el verano."</blockquote>
+    </div>
+  </div>
+</section>
+
+<!-- ========== CAPÍTULO II: THE ESCAPE ========== -->
+<section class="chapter chapter-escape" id="capitulo-2">
+  <div class="chapter-marker" aria-hidden="true">
+    <span class="cm-num">II</span>
+    <span class="cm-rule"></span>
+    <span class="cm-label">THE ESCAPE</span>
+  </div>
+  <div class="escape-editorial">
+    <div class="ee-col-left">
+      <div class="ee-img ee-img-1" data-reveal>
+        <img src="https://images.pexels.com/photos/1239291/pexels-photo-1239291.jpeg?auto=compress&cs=tinysrgb&w=500&h=680&fit=crop" alt="The Escape Look 1" loading="lazy"/>
+      </div>
+      <div class="ee-text-block" data-reveal data-delay="150">
+        <h3 class="ee-title">Libertad<br/>sin compromiso</h3>
+        <p>Looks diseñados para el lujo de no tener itinerario. Para el hotel de cinco estrellas y también para la playa sin nombre que descubriste en una isla.</p>
+      </div>
+    </div>
+    <div class="ee-col-right">
+      <div class="ee-quote-big" data-reveal>
+        <span>THE</span>
+        <span class="eq-italic">Escape</span>
+      </div>
+      <div class="ee-img ee-img-2" data-reveal data-delay="200">
+        <img src="https://images.pexels.com/photos/1769408/pexels-photo-1769408.jpeg?auto=compress&cs=tinysrgb&w=500&h=620&fit=crop" alt="The Escape Look 2" loading="lazy"/>
+      </div>
+      <div class="ee-img ee-img-3" data-reveal data-delay="300">
+        <img src="https://images.pexels.com/photos/2835562/pexels-photo-2835562.jpeg?auto=compress&cs=tinysrgb&w=500&h=400&fit=crop" alt="The Escape Look 3" loading="lazy"/>
+      </div>
+    </div>
+  </div>
+  <!-- Destination strip -->
+  <div class="destination-strip" data-reveal>
+    <span>Mykonos</span>
+    <span aria-hidden="true">◆</span>
+    <span>Tulum</span>
+    <span aria-hidden="true">◆</span>
+    <span>Positano</span>
+    <span aria-hidden="true">◆</span>
+    <span>Bali</span>
+    <span aria-hidden="true">◆</span>
+    <span>Saint-Tropez</span>
+    <span aria-hidden="true">◆</span>
+    <span>Maldivas</span>
+    <span aria-hidden="true">◆</span>
+    <span>Capri</span>
+    <span aria-hidden="true">◆</span>
+    <span>Santorini</span>
+  </div>
+</section>
+
+<!-- ========== LOOKBOOK INTERACTIVO ========== -->
+<section class="lookbook-section" id="lookbook">
+  <div class="lb-header" data-reveal>
+    <span class="section-eyebrow">LOOKBOOK · SS2026</span>
+    <h2 class="lb-title">Looks que son<br/><em>portadas de revista</em></h2>
+  </div>
+  <div class="lookbook-grid">
+    <div class="look-card lk-featured" data-reveal>
+      <div class="look-img-wrap">
+        <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop" alt="Look 01 — Riviera" loading="lazy"/>
+        <div class="look-hover">
+          <span class="look-num">01</span>
+          <h4>The Riviera Look</h4>
+          <p>Vestido lino crudo · Sandalias doradas · Sombrero artesanal</p>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20quiero%20informaci%C3%B3n%20sobre%20el%20Look%2001%20Riviera." target="_blank" rel="noopener" class="look-cta">Pedir Información</a>
+        </div>
+      </div>
+    </div>
+    <div class="look-card" data-reveal data-delay="100">
+      <div class="look-img-wrap">
+        <img src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=500&h=620&fit=crop" alt="Look 02 — Mykonos" loading="lazy"/>
+        <div class="look-hover">
+          <span class="look-num">02</span>
+          <h4>The Mykonos Look</h4>
+          <p>Set lino blanco · Accesorios marinos</p>
+          <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="look-cta">Pedir Información</a>
+        </div>
+      </div>
+    </div>
+    <div class="look-card" data-reveal data-delay="200">
+      <div class="look-img-wrap">
+        <img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=500&h=620&fit=crop" alt="Look 03 — Tulum" loading="lazy"/>
+        <div class="look-hover">
+          <span class="look-num">03</span>
+          <h4>The Tulum Look</h4>
+          <p>Camisa lino arena · Pantalón fluido</p>
+          <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="look-cta">Pedir Información</a>
+        </div>
+      </div>
+    </div>
+    <div class="look-card lk-tall" data-reveal data-delay="100">
+      <div class="look-img-wrap">
+        <img src="https://images.pexels.com/photos/2058986/pexels-photo-2058986.jpeg?auto=compress&cs=tinysrgb&w=500&h=800&fit=crop" alt="Look 04 — Sunset" loading="lazy"/>
+        <div class="look-hover">
+          <span class="look-num">04</span>
+          <h4>The Sunset Look</h4>
+          <p>Conjunto terracota · Accesorios dorados</p>
+          <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="look-cta">Pedir Información</a>
+        </div>
+      </div>
+    </div>
+    <div class="look-card" data-reveal data-delay="300">
+      <div class="look-img-wrap">
+        <img src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&cs=tinysrgb&w=500&h=620&fit=crop" alt="Look 05 — Capri" loading="lazy"/>
+        <div class="look-hover">
+          <span class="look-num">05</span>
+          <h4>The Capri Look</h4>
+          <p>Midi dress azul océano · Sombrero panamá</p>
+          <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="look-cta">Pedir Información</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== COLECCIÓN DESTACADA ========== -->
+<section class="collection-section" id="coleccion">
+  <div class="col-header" data-reveal>
+    <span class="section-eyebrow">ENDLESS SUMMER 2026</span>
+    <h2 class="col-title">La Colección</h2>
+  </div>
+  <div class="products-grid">
+
+    <div class="product-card" data-reveal>
+      <div class="product-img-wrap">
+        <img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=500&h=680&fit=crop" alt="Linen Escape Shirt" loading="lazy"/>
+        <div class="product-overlay">
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20Linen%20Escape%20Shirt." target="_blank" rel="noopener" class="product-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Comprar vía WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-tag">LINO PREMIUM</span>
+        <h3 class="product-name">Linen Escape Shirt</h3>
+        <p class="product-desc">La camisa que lleva el aroma del Mediterráneo contigo. 100% lino premium de secado rápido.</p>
+        <div class="product-footer">
+          <span class="product-price">MXN $2,400</span>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20Linen%20Escape%20Shirt." target="_blank" rel="noopener" class="product-btn">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card pc-featured" data-reveal data-delay="100">
+      <div class="product-img-wrap">
+        <img src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=500&h=680&fit=crop" alt="Ocean Breeze Dress" loading="lazy"/>
+        <span class="product-badge">FAVORITA</span>
+        <div class="product-overlay">
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20el%20Ocean%20Breeze%20Dress." target="_blank" rel="noopener" class="product-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Comprar vía WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-tag">VESTIDO RESORT</span>
+        <h3 class="product-name">Ocean Breeze Dress</h3>
+        <p class="product-desc">Creado para las cenas al borde del mar y los amaneceres en terraza. Algodón seda de máxima suavidad.</p>
+        <div class="product-footer">
+          <span class="product-price">MXN $3,800</span>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20el%20Ocean%20Breeze%20Dress." target="_blank" rel="noopener" class="product-btn">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-reveal data-delay="200">
+      <div class="product-img-wrap">
+        <img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=500&h=680&fit=crop" alt="Sunset Resort Set" loading="lazy"/>
+        <div class="product-overlay">
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20el%20Sunset%20Resort%20Set." target="_blank" rel="noopener" class="product-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Comprar vía WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-tag">SET RESORT</span>
+        <h3 class="product-name">Sunset Resort Set</h3>
+        <p class="product-desc">El conjunto perfecto para cuando el horizonte se tiñe de naranja y el tiempo se detiene.</p>
+        <div class="product-footer">
+          <span class="product-price">MXN $4,200</span>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20el%20Sunset%20Resort%20Set." target="_blank" rel="noopener" class="product-btn">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card" data-reveal data-delay="300">
+      <div class="product-img-wrap">
+        <img src="https://images.pexels.com/photos/2058986/pexels-photo-2058986.jpeg?auto=compress&cs=tinysrgb&w=500&h=680&fit=crop" alt="Riviera Linen Pants" loading="lazy"/>
+        <div class="product-overlay">
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesan%20los%20Riviera%20Linen%20Pants." target="_blank" rel="noopener" class="product-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Comprar vía WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-tag">PANTALÓN LINO</span>
+        <h3 class="product-name">Riviera Linen Pants</h3>
+        <p class="product-desc">Corte ancho, caída perfecta. Para el desayuno en terraza y la tarde de compras en el pueblo.</p>
+        <div class="product-footer">
+          <span class="product-price">MXN $2,800</span>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesan%20los%20Riviera%20Linen%20Pants." target="_blank" rel="noopener" class="product-btn">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="product-card pc-wide" data-reveal data-delay="200">
+      <div class="product-img-wrap">
+        <img src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&cs=tinysrgb&w=800&h=680&fit=crop" alt="Azure Beach Collection" loading="lazy"/>
+        <div class="product-overlay">
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20Azure%20Beach%20Collection." target="_blank" rel="noopener" class="product-wa-btn">
+            <svg viewBox="0 0 24 24" fill="currentColor" width="16" height="16"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Comprar vía WhatsApp
+          </a>
+        </div>
+      </div>
+      <div class="product-info">
+        <span class="product-tag">COLECCIÓN ESPECIAL</span>
+        <h3 class="product-name">Azure Beach Collection</h3>
+        <p class="product-desc">La pieza más codiciada de la temporada. Azul océano profundo, corte midi, tela de algodón seda que sigue el viento.</p>
+        <div class="product-footer">
+          <span class="product-price">MXN $5,600</span>
+          <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20Azure%20Beach%20Collection." target="_blank" rel="noopener" class="product-btn">Consultar</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- ========== VIDEO EXPERIENCE ========== -->
+<section class="video-experience" id="video-exp">
+  <div class="ve-bg">
+    <img src="https://images.pexels.com/photos/1562983/pexels-photo-1562983.jpeg?auto=compress&cs=tinysrgb&w=1800&h=900&fit=crop" alt="SOLARA Video Experience" loading="lazy"/>
+    <div class="ve-overlay"></div>
+  </div>
+  <div class="ve-content" data-reveal>
+    <span class="section-eyebrow light">VIDEO EXPERIENCE</span>
+    <h2 class="ve-title">Descubre el<br/><em>movimiento</em></h2>
+    <p class="ve-body">Las telas que respiran. El lino que ondea. La calidad que se percibe antes de tocar.</p>
+    <a href="https://wa.me/525551234567?text=Hola%2C%20quiero%20ver%20el%20cat%C3%A1logo%20completo%20de%20SOLARA%20Endless%20Summer%202026." target="_blank" rel="noopener" class="btn-pearl">Solicitar Catálogo Completo</a>
+  </div>
+  <!-- Play button visual -->
+  <div class="ve-play-ring" aria-hidden="true">
+    <div class="ve-play-inner">▶</div>
+  </div>
+</section>
+
+<!-- ========== CAPÍTULO III: THE SUNSET ========== -->
+<section class="chapter chapter-sunset" id="capitulo-3">
+  <div class="chapter-marker" aria-hidden="true">
+    <span class="cm-num">III</span>
+    <span class="cm-rule"></span>
+    <span class="cm-label">THE SUNSET</span>
+  </div>
+  <div class="sunset-layout">
+    <div class="sunset-img-grid">
+      <div class="sig-1" data-reveal>
+        <img src="https://images.pexels.com/photos/1457983/pexels-photo-1457983.jpeg?auto=compress&cs=tinysrgb&w=600&h=750&fit=crop" alt="Sunset Look 1" loading="lazy"/>
+      </div>
+      <div class="sig-2" data-reveal data-delay="150">
+        <img src="https://images.pexels.com/photos/3889843/pexels-photo-3889843.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop" alt="Sunset Look 2" loading="lazy"/>
+      </div>
+      <div class="sig-3" data-reveal data-delay="300">
+        <img src="https://images.pexels.com/photos/1769408/pexels-photo-1769408.jpeg?auto=compress&cs=tinysrgb&w=600&h=500&fit=crop" alt="Sunset Look 3" loading="lazy"/>
+      </div>
+    </div>
+    <div class="sunset-text" data-reveal>
+      <h2 class="chapter-title">Sofisticación<br/>para el<br/><em>Atardecer</em></h2>
+      <p class="chapter-body">Cuando el sol besa el horizonte, tu look debe estar a la altura de ese momento. Prendas diseñadas para la cena al borde del mar, el cóctel en la terraza y la madrugada que no quieres que termine.</p>
+      <blockquote class="sunset-quote">"Desde un desayuno frente al mar hasta una cena al atardecer, sin cambiar de ropa."</blockquote>
+      <a href="#coleccion" class="btn-ocean">Ver Looks de Noche</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== GALERÍA EDITORIAL ========== -->
+<section class="editorial-gallery" id="editorial">
+  <div class="eg-header" data-reveal>
+    <span class="section-eyebrow">GALERÍA EDITORIAL</span>
+    <h2 class="eg-title">Lifestyle &amp;<br/><em>Resort</em></h2>
+  </div>
+  <div class="eg-masonry">
+    <div class="eg-item eg-tall" data-reveal>
+      <img src="https://images.pexels.com/photos/1457983/pexels-photo-1457983.jpeg?auto=compress&cs=tinysrgb&w=450&h=700&fit=crop" alt="Editorial 1" loading="lazy"/>
+    </div>
+    <div class="eg-item" data-reveal data-delay="80">
+      <img src="https://images.pexels.com/photos/3889843/pexels-photo-3889843.jpeg?auto=compress&cs=tinysrgb&w=450&h=400&fit=crop" alt="Editorial 2" loading="lazy"/>
+    </div>
+    <div class="eg-item" data-reveal data-delay="160">
+      <img src="https://images.pexels.com/photos/2835562/pexels-photo-2835562.jpeg?auto=compress&cs=tinysrgb&w=450&h=400&fit=crop" alt="Editorial 3" loading="lazy"/>
+    </div>
+    <div class="eg-item eg-tall" data-reveal data-delay="80">
+      <img src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=450&h=700&fit=crop" alt="Editorial 4" loading="lazy"/>
+    </div>
+    <div class="eg-item" data-reveal data-delay="240">
+      <img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=450&h=400&fit=crop" alt="Editorial 5" loading="lazy"/>
+    </div>
+    <div class="eg-item" data-reveal data-delay="320">
+      <img src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&cs=tinysrgb&w=450&h=400&fit=crop" alt="Editorial 6" loading="lazy"/>
+    </div>
+    <div class="eg-item eg-wide" data-reveal data-delay="160">
+      <img src="https://images.pexels.com/photos/1562983/pexels-photo-1562983.jpeg?auto=compress&cs=tinysrgb&w=900&h=400&fit=crop" alt="Editorial 7 wide" loading="lazy"/>
+    </div>
+    <div class="eg-item" data-reveal data-delay="280">
+      <img src="https://images.pexels.com/photos/2058986/pexels-photo-2058986.jpeg?auto=compress&cs=tinysrgb&w=450&h=400&fit=crop" alt="Editorial 8" loading="lazy"/>
+    </div>
+  </div>
+</section>
+
+<!-- ========== MATERIALES ========== -->
+<section class="materials-section" id="materiales">
+  <div class="ms-inner" data-reveal>
+    <span class="section-eyebrow">MATERIALES &amp; CALIDAD</span>
+    <h2 class="ms-title">La Diferencia<br/><em>está en los detalles</em></h2>
+  </div>
+  <div class="materials-grid">
+    <div class="mat-item" data-reveal>
+      <div class="mat-img">
+        <img src="https://images.pexels.com/photos/3889843/pexels-photo-3889843.jpeg?auto=compress&cs=tinysrgb&w=500&h=360&fit=crop" alt="Lino Premium" loading="lazy"/>
+      </div>
+      <h4>Lino Premium</h4>
+      <p>Cultivado en el Mediterráneo. La fibra más antigua del mundo, perfecta para el calor.</p>
+    </div>
+    <div class="mat-item" data-reveal data-delay="120">
+      <div class="mat-img">
+        <img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=500&h=360&fit=crop" alt="Algodón Ligero" loading="lazy"/>
+      </div>
+      <h4>Algodón Ligero</h4>
+      <p>Suave, transpirable y de comercio justo. La comodidad sin renunciar a la conciencia.</p>
+    </div>
+    <div class="mat-item" data-reveal data-delay="240">
+      <div class="mat-img">
+        <img src="https://images.pexels.com/photos/2058986/pexels-photo-2058986.jpeg?auto=compress&cs=tinysrgb&w=500&h=360&fit=crop" alt="Tejidos Transpirables" loading="lazy"/>
+      </div>
+      <h4>Tejidos Transpirables</h4>
+      <p>Tecnología de microfibra que regula la temperatura en los climas más cálidos.</p>
+    </div>
+    <div class="mat-item" data-reveal data-delay="360">
+      <div class="mat-img">
+        <img src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&cs=tinysrgb&w=500&h=360&fit=crop" alt="Acabados de Lujo" loading="lazy"/>
+      </div>
+      <h4>Acabados de Lujo</h4>
+      <p>Costuras francesas, botones de nácar y cierres invisibles. La calidad que no se ve, se siente.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ========== SOCIAL PROOF / INSTAGRAM WALL ========== -->
+<section class="instagram-wall" id="social">
+  <div class="iw-header" data-reveal>
+    <span class="section-eyebrow">COMUNIDAD SOLARA</span>
+    <h2 class="iw-title">El Verano<br/><em>de las demás</em></h2>
+    <p class="iw-sub">Nuestras clientas lo viven. Nosotras lo documentamos. Tú decides si te unes.</p>
+  </div>
+  <div class="iw-grid">
+    <div class="iw-item" data-reveal><img src="https://images.pexels.com/photos/1769408/pexels-photo-1769408.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_1" loading="lazy"/><div class="iw-overlay"><span>@mariasol.viaja</span></div></div>
+    <div class="iw-item" data-reveal data-delay="60"><img src="https://images.pexels.com/photos/2835562/pexels-photo-2835562.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_2" loading="lazy"/><div class="iw-overlay"><span>@valeriaresort</span></div></div>
+    <div class="iw-item iw-featured" data-reveal data-delay="120"><img src="https://images.pexels.com/photos/1457983/pexels-photo-1457983.jpeg?auto=compress&cs=tinysrgb&w=700&h=350&fit=crop" alt="@solara_client_3" loading="lazy"/><div class="iw-overlay"><span>@endless.summer.mx</span></div></div>
+    <div class="iw-item" data-reveal data-delay="180"><img src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_4" loading="lazy"/><div class="iw-overlay"><span>@lunaenelmarcasi</span></div></div>
+    <div class="iw-item" data-reveal data-delay="240"><img src="https://images.pexels.com/photos/2058986/pexels-photo-2058986.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_5" loading="lazy"/><div class="iw-overlay"><span>@sofiarincon</span></div></div>
+    <div class="iw-item" data-reveal data-delay="60"><img src="https://images.pexels.com/photos/1375849/pexels-photo-1375849.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_6" loading="lazy"/><div class="iw-overlay"><span>@camposol.resort</span></div></div>
+    <div class="iw-item" data-reveal data-delay="180"><img src="https://images.pexels.com/photos/2220316/pexels-photo-2220316.jpeg?auto=compress&cs=tinysrgb&w=350&h=350&fit=crop" alt="@solara_client_7" loading="lazy"/><div class="iw-overlay"><span>@ritamyluxury</span></div></div>
+    <div class="iw-item iw-tall" data-reveal data-delay="120"><img src="https://images.pexels.com/photos/1536619/pexels-photo-1536619.jpeg?auto=compress&cs=tinysrgb&w=350&h=700&fit=crop" alt="@solara_client_8" loading="lazy"/><div class="iw-overlay"><span>@daniela.resort</span></div></div>
+  </div>
+  <div class="iw-cta" data-reveal>
+    <a href="https://wa.me/525551234567" target="_blank" rel="noopener" class="btn-ocean">Únete a la comunidad</a>
+  </div>
+</section>
+
+<!-- ========== CAPÍTULO IV: THE ENDLESS SUMMER ========== -->
+<section class="chapter-4-fullscreen" id="capitulo-4">
+  <div class="c4-bg">
+    <img src="https://images.pexels.com/photos/1562983/pexels-photo-1562983.jpeg?auto=compress&cs=tinysrgb&w=1800&h=900&fit=crop" alt="The Endless Summer" loading="lazy"/>
+    <div class="c4-overlay"></div>
+  </div>
+  <div class="c4-content" data-reveal>
+    <div class="chapter-marker light" aria-hidden="true">
+      <span class="cm-num">IV</span>
+      <span class="cm-rule"></span>
+      <span class="cm-label">THE ENDLESS SUMMER</span>
+    </div>
+    <h2 class="c4-title">El verano termina.<br/><em>El estilo permanece.</em></h2>
+    <p class="c4-sub">Piezas diseñadas para perdurar, para viajar, para vivir. SOLARA Endless Summer 2026.</p>
+    <div class="c4-ctas">
+      <a href="#coleccion" class="btn-pearl">Comprar Ahora</a>
+      <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20colecci%C3%B3n%20Endless%20Summer%202026." target="_blank" rel="noopener" class="btn-ghost-hero">Contactar por WhatsApp</a>
+      <a href="https://wa.me/525551234567?text=Hola%2C%20quisiera%20solicitar%20el%20cat%C3%A1logo%20completo%20de%20SOLARA%20Endless%20Summer%202026." target="_blank" rel="noopener" class="btn-ghost-hero">Solicitar Catálogo</a>
+    </div>
+  </div>
+</section>
+
+<!-- ========== FOOTER ========== -->
+<footer class="footer">
+  <div class="footer-top" data-reveal>
+    <div class="ft-brand">
+      <span class="ft-logo">SOLARA</span>
+      <p>Endless Summer 2026<br/>Resort Wear Collection</p>
+    </div>
+    <div class="ft-col">
+      <h4>Colección</h4>
+      <a href="#capitulo-1">The Arrival</a>
+      <a href="#capitulo-2">The Escape</a>
+      <a href="#lookbook">Lookbook</a>
+      <a href="#coleccion">Productos</a>
+      <a href="#capitulo-3">The Sunset</a>
+    </div>
+    <div class="ft-col">
+      <h4>Comprar</h4>
+      <a href="https://wa.me/525551234567" target="_blank" rel="noopener">WhatsApp</a>
+      <a href="#coleccion">Colección Completa</a>
+      <a href="#editorial">Galería Editorial</a>
+    </div>
+    <div class="ft-col">
+      <h4>Contacto</h4>
+      <a href="https://wa.me/525551234567" target="_blank" rel="noopener">+52 555 123 4567</a>
+      <a href="mailto:hola@solara-resort.demo">hola@solara-resort.demo</a>
+      <a href="#">@solara_resort</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>© 2026 SOLARA. Endless Summer Collection. All rights reserved.</span>
+    <div class="ft-legal">
+      <a href="#">Privacidad</a>
+      <a href="#">Términos</a>
+    </div>
+  </div>
+</footer>
+
+<!-- FLOATING WA -->
+<a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20colecci%C3%B3n%20Endless%20Summer%202026." target="_blank" rel="noopener" class="fab-wa" id="fab-wa" aria-label="Comprar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" width="26" height="26"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+  <span class="fab-label">Endless Summer 2026</span>
+</a>
+
+<!-- STICKY MOBILE BAR -->
+<div class="sticky-mobile" id="sticky-mobile">
+  <a href="#coleccion" class="sm-btn">Ver Colección</a>
+  <a href="https://wa.me/525551234567?text=Hola%2C%20me%20interesa%20la%20colecci%C3%B3n%20Endless%20Summer%202026." target="_blank" rel="noopener" class="sm-btn sm-wa">Comprar por WhatsApp</a>
+</div>
+
+<script src="solara.js"></script>
+</body>
+</html>
